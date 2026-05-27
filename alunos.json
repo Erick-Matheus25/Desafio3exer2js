@@ -4,36 +4,60 @@
     "nome": "Ana Beatriz",
     "curso": "Análise e Desenvolvimento de Sistemas",
     "status": "Ativo",
-    "idade": 22
+    "idade": 22,
+    "cidade": "São Paulo",
+    "email": "ana@email.com"
   },
   {
     "id": 2,
     "nome": "Carlos Eduardo",
     "curso": "Redes de Computadores",
     "status": "Inativo",
-    "idade": 24
+    "idade": 24,
+    "cidade": "Rio de Janeiro",
+    "email": "carlos@email.com"
+  },
+   {
+    "id": 3,
+    "nome": "Mariana Souza",
+    "curso": "Engenharia de Software",
+    "status": "Ativo",
+    "idade": 21,
+    "cidade": "Belo Horizonte",
+    "email": "mariana@email.com"
   },
   {
     "id": 3,
     "nome": "Mariana Souza",
     "curso": "Engenharia de Software",
     "status": "Ativo",
-    "idade": 21
-  }
+    "idade": 21,
+    "cidade": "Belo Horizonte",
+    "email": "mariana@email.com"
+  },
   {
+    "id": 4,
     "nome": "Lucas",
     "idade": 19,
-    "curso": "JavaScript"
+    "curso": "JavaScript",
+    "cidade": "Porto Alegre",
+    "email": "lucas@email.com"
   },
   {
+    "id": 5,
     "nome": "Fernanda",
     "idade": 24,
-    "curso": "UX/UI"
+    "curso": "UX/UI",
+    "cidade": "Salvador",
+    "email": "fernanda@email.com"
   },
   {
+    "id": 6,
     "nome": "Pedro",
     "idade": 21,
-    "curso": "Python"
+    "curso": "Python",
+    "cidade": "Curitiba",
+    "email": "pedro@email.com"
   }
   
 
